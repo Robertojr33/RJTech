@@ -1,0 +1,1339 @@
+# ============================================================================
+#  radios.txt  -  Lista de rádios do RJ Rádio Player
+# ----------------------------------------------------------------------------
+#  Formato:   Nome da Rádio | Link do stream | Cidade | País
+#  - Linhas em branco e linhas começando com # são ignoradas.
+#  - Pode usar "|" (recomendado), TAB ou ";" como separador.
+#  - Cidade e País são opcionais (viram "Sem cidade" / "Outros").
+#
+#  Para adicionar: copie uma linha, troque nome/link/cidade/país e salve.
+#  O botão "Atualizar" no app recarrega este arquivo na hora.
+# ============================================================================
+# https://www.google.com/s2/favicons?sz=128&domain=newradio.it
+# ------------------------------- BRASIL -------------------------------------
+
+# São Paulo (SP) //https://www.antena1.com.br/api/v1/aovivo/getCurrentSongInfo/antena_1?FYC=5985179 - https://www.antena1.com.br/api/v1/aovivo/getCurrentSongInfo/antena_1
+Rádio Antena 1 - 94.7 | https://antenaone.crossradio.com.br/stream/1; | São Paulo (SP) | Brasil | 1 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuXf6kAGXMIKXZhk5-TM1LffaPf5FljbM_pSZF2oNBBA&s=10
+
+Mix FM 106.3 | https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_SAOPAULOAAC.aac | São Paulo (SP) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9Y238zFayuB0AIQpx9HDxC_fOF25d7pJOS4mbZHx1Ww&s
+
+Alpha FM 101.7 | https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALPHAFM_ADP.aac | São Paulo (SP) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9nS3hsC4T83ZIJbNT-RcZiMPhV53JixI1eYDqr-xJUQ&s
+
+89 FM A Rádio Rock | https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_89FM_ADP.aac | São Paulo (SP) | Brasil | 1 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiRQcJ_PbopkDe11RD9f3cFGnwr6MsIIAXC0vkYyuTOQ&s
+
+Kiss FM 92.5 | https://26593.live.streamtheworld.com/RADIO_KISSFM_ADP.aac | São Paulo (SP) | Brasil | 1 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSg5ke2wmsFbhaj_Y5psXW4DdaKNkUY7mAKwWxmzw3Lzg&s
+
+BandNews FM | https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC.aac | São Paulo (SP) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO46c7UgADyfukxdh3XiQ8rUuB80n_kK1BvADki2WyGw&s=10
+
+CBN São Paulo | https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac | São Paulo (SP) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqr0vI0KwSbjrcPFmg299kgvQq3HKGkGNyi9fXPLa2iA&s=10
+
+Nova Brasil FM | https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_SPAAC.aac | São Paulo (SP) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMOOMjOcOs2u28SrpoqILioVetdKdwhSQyKBwMZd9J_Q&s=10
+
+Rádio 80 Hits Brasil - Radinho de Pilha... | http://stm5.painelcast.com:7662/stream? | São Paulo (SP) | Brasil | 0 | https://img.radios.com.br/radio/lg/radio266503_1760522299.jpeg
+
+
+
+#XXXX | XXXX | São Paulo (SP) | Brasil | 0 | XXXXX
+#XXXX | XXXX | São Paulo (SP) | Brasil | 0 | XXXXX
+#XXXX | XXXX | São Paulo (SP) | Brasil | 0 | XXXXX
+#XXXX | XXXX | São Paulo (SP) | Brasil | 0 | XXXXX
+#XXXX | XXXX | São Paulo (SP) | Brasil | 0 | XXXXX
+#XXXX | XXXX | São Paulo (SP) | Brasil | 0 | XXXXX
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Santos (SP)
+Saudade FM 99.7 | https://playerservices.streamtheworld.com/api/livestream-redirect/SAUDADE_FMAAC.aac | Santos | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtEmt499xVuBBx2ePyPSPguei9C8b3jU83zsCEbJYOKQ&s=10
+
+
+
+
+
+
+
+
+
+
+# Rio de Janeiro (RJ)
+FM O Dia 99.7 FM (Macaé) | https://wz7.servidoresbrasil.com:8274/stream | Rio de Janeiro (RJ) | Brasil | 1 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqDFq2mft2jpX29KK61iDTOcnYawUsgcXQheOc9_fsMA&s=10
+
+Rádio Melodia 97.5 | https://26573.live.streamtheworld.com/MELODIAFMAAC.aac | Rio de Janeiro (RJ) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI4hs6H4WIKIEBd_6vUOzg5WwuV8KQBXzf15Jf5Db50w&s
+
+Rádio Antena 1 FM 103.7 - Muito mais música! | http://a1rj.streams.com.br:7801/sm | Rio de Janeiro (RJ) | Brasil | 0 | https://play-lh.googleusercontent.com/MVj3mD1iEtZJM99DMG5TcUFJNn21_zffX7ynzHezxbO40zEHIX4ppEYw3dcI4hj5XWAeICmCT-_OKEQsDXOPzA
+
+Rádio Globo 98.1 FM - A rádio que vibra com você! | https://26583.live.streamtheworld.com/RADIO_GLOBO_RJAAC.aac? | Rio de Janeiro (RJ) | Brasil | 0 | https://img.radios.com.br/radio/xl/radio8817_1676300226.png
+
+Rádio Hits 99.7 FM (Macaé) | https://wz7.servidoresbrasil.com:9984/stream? | Rio de Janeiro (RJ) | Brasil | 1 | https://www.guiademidia.com.br/imagens/radios/rj/macae/radio-hits-fm.png
+
+Rádio Tupi FM 96.5 | https://8923.brasilstream.com.br/stream | Rio de Janeiro (RJ) | Brasil | 0 | https://img.radios.com.br/radio/xl/radio14215_1732190432.png
+
+Rádio JB 99.9 FM - Música e Informação! | http://playerservices.streamtheworld.com/api/livestream-redirect/JBFM.mp3 | Rio de Janeiro (RJ) | Brasil | 0 | https://tudoradio.com/img/uploads/radios/67c8605f215a7.png
+
+Rádio BandNews 90.3 FM - Em 1 segundo, tudo pode mudar | https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_RJAAC.aac? | Rio de Janeiro (RJ) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5eFbDAqx--F27B12teGdRPdaPS_-TKnZf93AtuDKpwQ&s
+
+Rádio CBN Rio 92.5 FM - A rádio que toca notícia! | https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_RJAAC.aac? | Rio de Janeiro (RJ) | Brasil | 0 | https://tudoradio.com/img/uploads/radios/6a77be47157ee.png
+
+Rádio Bossa Nova Brazil | http://54.38.43.201:8009/stream-128kmp3-BossaNovaBrazil | Rio de Janeiro (RJ) | Brasil | 0 | https://img.radios.com.br/radio/xl/radio31002_1517917829.jpg
+
+Rádio Mix 102,1 FM - O Melhor Mix do Rio. | https://playerservices.streamtheworld.com/api/livestream-redirect/MIXRIOAAC_SC? | Rio de Janeiro (RJ) | Brasil | 0 | https://mixriofm.com.br/assets/img/logo-player-disco.jpg
+
+#XXXXX | XXXXXX | Rio de Janeiro (RJ) | Brasil | 0 | XXXXXX
+#XXXXX | XXXXXX | Rio de Janeiro (RJ) | Brasil | 0 | XXXXXX
+#XXXXX | XXXXXX | Rio de Janeiro (RJ) | Brasil | 0 | XXXXXX
+#XXXXX | XXXXXX | Rio de Janeiro (RJ) | Brasil | 0 | XXXXXX
+#XXXXX | XXXXXX | Rio de Janeiro (RJ) | Brasil | 0 | XXXXXX
+#XXXXX | XXXXXX | Rio de Janeiro (RJ) | Brasil | 0 | XXXXXX
+#XXXXX | XXXXXX | Rio de Janeiro (RJ) | Brasil | 0 | XXXXXX
+#XXXXX | XXXXXX | Rio de Janeiro (RJ) | Brasil | 0 | XXXXXX
+
+
+# SP - Rádio Capital Retrô - O Nosso Tempo é a Música! (SP)<URL>https://everest.radionanet.com/retro</URL> - Rádio Capital Retrô - O Nosso Tempo é a Música! (SP)<IMG>R_CAPITAL_RETRO_SP</IMG>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Belo Horizonte (MG)
+Rádio Itatiaia 95.7 | https://8903.brasilstream.com.br/stream | Belo Horizonte | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz59HHOJ8bZ_rOp7iqynDT47JSrcOuebxBkbiKOaQzfg&s=10
+
+BH FM 102.1 | https://playerservices.streamtheworld.com/api/livestream-redirect/BHFMAAC.aac | Belo Horizonte | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRCPpVRUR2UKcZYWbel5XjqlbFdBzlBABsx0kLbDDthw&s=10
+
+Jovem Pan BH 99.1 | https://8062.brasilstream.com.br//stream | Belo Horizonte | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrk_RAGbhJU0myNv01XI5YAZShWOTqMcga0mH9tCQ9Gg&s=10
+
+
+
+
+
+
+# Curitiba (PR)
+89 A Rádio Rock 89.3 | https://ice.fabricahost.com.br/89fmcuritiba | Curitiba | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIrKM2PK_Z2Xoju2Nbv84zmvdYR3ln-UNi3YlMI0f3eQ&s=10
+
+Rádio Alpha FM 90.1 | https://radio901.webnimbus.cloud/radioalpha/icecast.audio | Curitiba | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfnip_8KhQ0sjJI1U7hy_H3KstXF1B7GMjYf6HXeXnmQ&s
+
+Ouro Verde FM 105.5 | https://8522.brasilstream.com.br/stream | Curitiba | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeuM5avNVHI9FMIp4SYw1ND_q8imDKVvgxES7Y-96ZvA&s=10
+
+TMC 100.3 FM | https://playerservices.streamtheworld.com/api/livestream-redirect/RT_CWB.mp3 | Curitiba | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvR_FSBXrELrSx8kTD0_wu-lzNGba0Q4PikeZm3a7o0A&s=10
+
+91 Rock | http://servidor40.brlogic.com:8044/live | Curitiba | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrbwCOQgbInbp_cif0dQDATuTiJJU-HMVrFzy35G2nMA&s=10
+
+Rádio Evangelizar | https://8239.brasilstream.com.br/stream?origem=radios.com.br | Curitiba | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8K7Vj1qmXK5qjIZYCoBtJkTOunfgwS6rIysBXmNxOFQ&s=10
+
+
+
+
+
+
+
+
+
+# Londrina (PR)
+Rádio Paiquerê 91.7 | https://ice.fabricahost.com.br/paiquere917 | Londrina | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR594eLKbCUc5IFF8r8B-zdgRZOZ4Wx9byKLOeHgO_Iw&s=10
+
+Mundo Livre FM 93.1 | https://rrdns-continental.webnow.com.br/mllondrina.mp3 | Londrina | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAn5bBYzO_ES_hM2qW7pROFRSUF140sYpfXpEgd97_9A&s=10
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Maringá (PR)
+
+Mundo Livre FM 102.5 | https://playerservices.streamtheworld.com/api/livestream-redirect/MUNDOLIVRE_MGAAAC.aac | Maringá | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlrHoyw_ns8PQuPRRVODzglqdWJ_NnDEN2XGWbxqRYqQ&s=10
+
+
+
+
+
+
+
+
+
+
+
+# Foz do Iguaçu (PR)
+
+Rádio 97.7 FM | https://audiostreaming1.septecloud.com.br/radio/8030/radio.mp3 | Foz do Iguaçu | Brasil | 0 | https://www.acheradios.com.br/media/imagens/R%C3%A1dio_97_FM_97.7_FM_Foz_do_Igua%C3%A7u_crop_200x200.jpg
+
+
+
+
+
+
+
+
+
+
+
+
+# Porto Alegre (RS)
+Rádio Pampa 97.5 | http://cast4.audiostream.com.br:8653/aac | Porto Alegre | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0BnaQiVWASueOmeGmFU-zuyNnID11VoZMvAX2_xCoTQ&s
+
+Eldorado FM 106.1 | https://cast4.audiostream.com.br:2652/mp3 | Porto Alegre | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAFeHJ4K4cO60e2oZslV8dfKB_mBwsSBzwne22uoGJZg&s=10
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Salvador (BA)
+
+Piatã FM - 94.3 FM | https://streaming.livespanel.com:9430/stream | Salvador | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDA2XQmVMBKRx9f5-Sjl3Idp-6NuQpzYrLNuoksPLsgg&s
+
+GFM 90.1 | https://ice.fabricahost.com.br/radiogfm | Salvador | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBccJh2I-0LEbmYR6WNjVCbmnIBg6Gv50cKoef0fZNkA&s=10 
+
+Rádio Metrópole 101.3 | https://listen.radioking.com/radio/268642/stream/313975 | Salvador | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIejDceatzYayNLdhwyCK5tLpLEpjPHqdTk67fEgzY3A&s=10
+
+Bahia FM - 88.7 FM | https://e-spo-102.fabricahost.com.br/radiobahiafm?f=1794324305N01M731056CF0HFEGQJ0TKB0R9N&tid= | Salvador | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_Nz0rloTbaGL76SiRGNen8FUTiAY2g67M-MbGnEu9_A&s=10
+
+Baiana FM - 89.3 FM | https://cast.radiu.live:8903/stream? | Salvador | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGtNi_mbEvxuUzTRX4WuAm9McVx_U45no770zSPeMHEg&s=10
+
+Jovem Pan FM Salvador - 91.3 FM | https://e-spo-101.fabricahost.com.br/jpsalvador?f=1794324718N01M731CS22FTTBQ6KDC5PD7NAH&tid= | Salvador | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQglE7_ABICuzyW3fc_1Kl5s5kySj52Yewn-MauTKfxUg&s=10
+
+Salvador FM - 92.3 FM | https://streaming.livespanel.com:9230/ssafm9230? | Salvador | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNBb8Ccis38d8bcA7l8Ov1auMVZ76KF4FWQlFC5QXCAw&s=10
+
+Rádio Rede Aleluia 95.9 FM - A rede da família! | https://station.azrmcsoftbroadcast.com.br/listen/radio_salvador/rd_salvador? | Salvador | Brasil | 0 | https://img.radios.com.br/radio/lg/radio57416_1586374537.jpg
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Recife (PE)
+
+Clube FM 99.1 | https://radio.saopaulo01.com.br/8016/stream | Recife (PE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3vuqPI7DZ1tL3hiaiCi-QpfoQ0Lvg9-vXQngb8GcnitttE47u0No-TTo&s=10
+
+FlashBack FM - Serra Talhada - Tocando o melhor do mundo! | http://hd.matutos.com.br:8008/;stream.mp3 | Recife (PE) | Brasil | 0 | https://img.radios.com.br/radio/lg/radio15662_1439401490.jpg
+
+#XXXX | XXXXX | Recife (PE) | Brasil | 0 | XXXXX
+#XXXX | XXXXX | Recife (PE) | Brasil | 0 | XXXXX
+#XXXX | XXXXX | Recife (PE) | Brasil | 0 | XXXXX
+#XXXX | XXXXX | Recife (PE) | Brasil | 0 | XXXXX
+#XXXX | XXXXX | Recife (PE) | Brasil | 0 | XXXXX
+#XXXX | XXXXX | Recife (PE) | Brasil | 0 | XXXXX
+#XXXX | XXXXX | Recife (PE) | Brasil | 0 | XXXXX
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Fortaleza (CE)
+
+Atlântico Sul FM 105.7 | https://streaming.livespanel.com:21057/stream | Fortaleza | Brasil | 0 | https://img.radios.com.br/radio/xl/radio10206_1781005834.png
+
+
+
+
+
+
+
+
+
+
+
+
+# Brasília (DF)
+
+Nova Brasil FM 97.5 | http://27403.live.streamtheworld.com:3690/NOVABRASIL_BSBAAC_SC | Brasília | Brasil | 0 | https://yt3.googleusercontent.com/KGp89_V0oqKZk4rG1Kr6ThmjDNvZvy2mo_oaV98pjO-XgT5vR7S5lo3MOhCF5cOsqav0LwYA=s900-c-k-c0x00ffffff-no-rj
+
+Jovem Pan FM 106.3 | https://shout25.crossradio.com.br:18022/1 | Brasília | Brasil | 0 | https://upload.wikimedia.org/wikipedia/commons/d/da/Jovem_Pan_FM_Bras%C3%ADlia_2022.jpg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original
+
+
+Rádio Flashback Manchete | https://server01.ouvir.radio.br:8018/stream? | Brasília | Brasil | 1 | https://radio-ao-vivo-brasil.com/storage/radios/4251/4727/conversions/logo-Radio-Manchete-lg.webp
+
+
+#XXXX | XXXXX | Brasília | Brasil | 0 | XXXXXX
+#XXXX | XXXXX | Brasília | Brasil | 0 | XXXXXX
+#XXXX | XXXXX | Brasília | Brasil | 0 | XXXXXX
+#XXXX | XXXXX | Brasília | Brasil | 0 | XXXXXX
+#XXXX | XXXXX | Brasília | Brasil | 0 | XXXXXX
+#XXXX | XXXXX | Brasília | Brasil | 0 | XXXXXX
+#XXXX | XXXXX | Brasília | Brasil | 0 | XXXXXX
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Goiânia (GO)
+
+Rádio Alpha 102.1 FM | https://ice.fabricahost.com.br/alphafm1021 | Goiânia | Brasil | 0 | https://img.radios.com.br/radio/xl/radio17739_1789730551.png
+
+89 FM A Rádio Rock Goiânia | https://ice.fabricahost.com.br/89aradiorockgo | Goiânia | Brasil | 0 | https://static-media.streema.com/media/cache/fc/54/fc548d5b8be400b401f7e8d297ee02ee.jpg
+
+Rádio Vinha FM 91.9 | http://streaming.vinhafm.com.br/stream | Goiânia | Brasil | 0 | https://play-lh.googleusercontent.com/wP4JtwzodD8l2kUm2tjZxKjt2FlVSfojobd6ocNjKvevuv-6welcCuWIo2ZZDI8wjpcbbjNqaUb2_TbbIusa=s0-br30
+
+Rádio Universitária UFG | https://streaming.ufg.br:8443/radiouniversitaria | Goiânia | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8XrRGNvDObw_IdoSeh6uDCqSKe_D_YrOXyc3GeA3iUA&s
+
+
+
+
+
+
+
+
+
+
+
+# Anápolis (GO)
+
+105.7 FM Anápolis | https://ice.fabricahost.com.br/1057anapolis | Anápolis | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQha0Exbz7qNQU_vGTxGgIX-S1bS5eTDNpn6aH1IuaW0g&s=10
+
+Rádio São Francisco 97.7 | https://cast.hoost.com.br:20150/stream | Anápolis | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlNRjruG-aXC08Bb0ud6gF5BA3JaIFlBNOAm6nnq_CQfglsXe2dD3rLjrl&s=10
+
+Rádio Nova FM | https://player.g2play.com.br/proxy/27362 | Anápolis | Brasil | 0 | https://img.radios.com.br/radio/xl/radio149383_1600783690.png
+
+
+
+
+
+
+# Manaus (AM)
+
+Difusora Manaus 96.9 | http://69.16.236.247:9300/;mp3 | Manaus | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRl2qiCKFsfzlcQjbHlviYx3umHUbm3Y7jnj1kjlDE_nOgP4jfIJVgnDe0G&s=10
+
+Tiradentes 89.7 FM | http://189.2.83.108:8040/tiradentes | Manaus | Brasil | 0 | https://img.radios.com.br/radio/xl/radio25104_1701351156.png
+
+Rádio AM News | https://stm17.painelcast.com:7442/stream | Manaus | Brasil | 0 | https://img.radios.com.br/radio/xl/radio112401_1696415561.png
+
+Rádio Xibé | https://radio.terrapreta.org.br/listen/xibe/radio.mp3 | Manaus | Brasil | 0 | https://img.radios.com.br/radio/xl/radio257110_1755544394.jpg
+
+Rádio Marinha Manaus | https://stm0.inovativa.net/listen/radiomarinha/radio.mp3 | Manaus | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdeIT7E57_4aHdSAOsTDAfLubO0Y3rRf7Ig-8wyYILV4snq4Af8BCc9Io&s=10
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Belém (PA)
+
+Jovem Pan 107.5 FM | https://radio01.zas.media/8038/stream | Belém | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUzvT7sKR0l72fwOW1Eu9iS3HfD7AOFjkpbt1Ge22jgolR35BI45vM0LSJ&s=10
+
+Liberal FM 97.5 | http://177.105.192.70:9750/liberalfm.mp3 | Belém | Brasil | 0 | https://cdn-profiles.tunein.com/s6040/images/logog.png
+
+Rádio Clube do Pará | https://carajas2.jmvstream.com/live | Belém | Brasil | 0 | https://play-lh.googleusercontent.com/SSUld9qVpmhLF61z-wHwWM2PhzxHmH0XInPlcOfHVO8TzeYaqMXk6RXS-08js1RqdsJ3am8G5HdHy_2GFpE1
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Castanhal (PA)
+
+Rádio Castanhal 105.9 | https://server08.srvsh.com.br:8484/stream | Castanhal | Brasil | 0 | https://img.radios.com.br/radio/xl/radio115494_1613041199.jpeg
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Florianópolis (SC)
+
+Jovem Pan Florianópolis | https://live.paineldj.com.br/proxy/jfloripa?mp=/stream | Florianópolis | Brasil | 0 | https://play-lh.googleusercontent.com/TrfNqwIaXNW_oc8I1nvAxC2nOxCriywiXa-QGBdEzglOE14d6pSf9E-1RNwNHkj0Aqr7D7JJAONElvTYuUPbaA
+
+Atlântida 100.9 FM | https://27393.live.streamtheworld.com:443/ATL_FLO.mp3 | Florianópolis | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTzTucJpiBvEZudSDAqo1wLMQWZAkldMRPQaonS9vCbNIgEdkoqQOXgoU&s=10
+
+CBN Floripa | https://26673.live.streamtheworld.com/CBN_FLOAAC.aac | Florianópolis | Brasil | 0 | https://play-lh.googleusercontent.com/_gRF6i_cRJV31lTHQeKwrr---Ilk_myA-82QofSwNH59U2WFCAKPL8H2OQbt6lwVDXSeJ2ovG2FHBVjgxn5cYQ
+
+Rádio Catarinense FM | https://catarinensefm.streams.com.br/stream | Florianópolis | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsJMnzn_lgX7CYSh6SqBV9FjGMZXI2H3ViXQRrLZQcBqpNvnYdCrHTp3xH&s=10
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Joinville (SC)
+Udesc FM 91.9 | https://icecast.loopert.com/81 | Joinville | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzqEhOgRDMnuQvIFVXLS0w-uItDbzBlq8aI_reOWGH-yFABrgrxMfCOypW&s=10
+
+# site - https://ftp-pulsar.jovempan.com.br/mobradio/classic-pan-latest.json
+Classic Pan FM 88.3 Joinville (SC) | https://rdo.wisestream.io/play/fm883scjoinville | Joinville | Brasil | 1 | https://tudoradio.com/img/uploads/radios/68d1aa784e887.png
+
+Rádio Jovem Pan 91.1 FM | https://ice.fabricahost.com.br/jpjoinville | Joinville | Brasil | 1 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2DxiXeNPES5BFMGmuEaPPtVRhs2fuYLnHYZlpYn60jA&s=10
+
+
+
+
+
+
+# Blumenau (SC)
+Atlântida Blumenau | https://26493.live.streamtheworld.com:443/ATL_BLU.mp3 | Blumenau | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt0xb38j5W8hH8xeXaj7NU5cONAvI4DzSjt097gOt0YbIBsKGRCNOq-Jw&s=10
+
+Massa FM Blumenau | https://stm04.virtualcast.com.br:8004/massablumenau | Blumenau | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-D6uVX5ROWjKMaq1KLNSOy-Tzx4Eb_iBUBMoA7zG4KCFkBaZU9QuyGqid&s=10
+
+
+
+
+
+
+
+
+# Criciúma (SC)
+Atlântida 97.3 FM | https://26573.live.streamtheworld.com/ATL_CRI_FM.mp3 | Criciúma | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT72zUwvo3adlOkcs6fO2NNOa6xDaaxhvrERynKA92n5w&s=10
+
+
+
+
+
+
+# Imbituba (SC)
+Difusora 100.3 FM | http://r13.ciclano.io:8927/stream | Imbituba | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLccwk9OaVmiLuGWZQjqVWtZxoed09c0Hts5qMFe_5xHbIxDun9Gy3fac&s=10
+
+
+
+
+
+
+
+
+# Vitória (ES)
+Rockett 97.7 | https://8817.brasilstream.com.br/stream?cc=1645359200316 | Vitória | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHN0ZjQjqXJuyogXeriwz5dAQBAVeLapmotI9keNIDKg&s=10
+
+Rádio Clock 94.1 | https://azura4.cmaudioevideo.com:8040/radio.aac | Vitória | Brasil | 0 | https://tudoradio.com/img/uploads/noticias/69f34607be3f2.png
+
+
+
+
+
+
+
+
+
+
+
+# Campo Grande (MS)
+Capital 95 | https://stm1.srvif.com:7908/stream | Campo Grande | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1nNynXk65EGts9bc0c6FjJMBZiTzPKWzHn4kGR9OlwQvAm8fC3_LFQP4&s=10
+
+Cidade 97 | https://radio.megadj.com.br/listen/cidade97/radio.mp3 | Campo Grande | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyj2Z3jx5--40bL_Um6hrfipEj28zdscLNMU9vi3RCpg&s
+
+Difusora Pantanal 101.9 | https://aovivo.difusorapantanal.com.br/listen/difusora_pantanal/radio.mp3 | Campo Grande | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVPbtR8HM7ty6vSYVtbB_IX9PLFHakTyMPWZgT1_59n-q2CS2HP73Bbxg&s=10
+
+Morena FM 107.1 | http://centova.svdns.com.br:25518/stream | Campo Grande | Brasil | 0 | https://tudoradio.com/img/uploads/radios/5d8e83522fc9e.png
+
+
+
+
+
+
+
+
+# Natal (RN)
+94 FM Rádio Cidade | https://cidadedosolaac.jmvstream.com/stream | Natal | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT92WOFudaNVKjpu1jsHaTeUdVC9mb0xGY03avXIhCmlpYpEGkSt5dSHaSM&s=10
+
+104.7 FM Natal | https://radios.braviahost.com.br:8000/radio.mp3 | Natal | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQph5Gu7nUvSbZvN5x72pL-z_AueL84r6OjPNBq9jmuTLsRlrgQ0t-pACk&s=10
+
+Rádio Rural 91.9 | https://live9.livemus.com.br:27802/stream | Natal | Brasil | 0 | https://cdn-profiles.tunein.com/s126145/images/logog.jpg
+
+
+
+
+
+
+
+
+# João Pessoa (PB)
+Arapuan FM 98.9 | https://streaming.engelhosting.com.br:10036/stream | João Pessoa | Brasil | 0 | https://deolhonosertao.com.br/images/noticias/346/bef617e372eb9b4f0d7a9221966dd351.jpg
+
+Tabajara FM 105.5 | https://stm2.xcast.com.br:7524/stream | João Pessoa | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVkEQs4gnR0IlALHGC_52cOuAbFrFErLrVLD7QEZetKw&s=10
+
+Rádio Universidade 105.1 | https://stm20.srvstm.com:7264/;?type=https&nocache=1 | João Pessoa | Brasil | 0 | https://img.radios.com.br/radio/xl/radio142673_1783107150.jpg
+
+
+
+
+
+
+# Campina Grande (PB)
+Caturité FM | http://radio01.logicahost.com.br:8255/;stream.nsv | Campina Grande | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWo0RLzbmbc-QgeZdkj9Zm9TEpZJ44e23PrpXEiJXTebqI2uezkfmnuzhX&s=10
+
+
+
+
+
+
+
+
+# Sergipe (SE)
+Flávio Foster ao vivo - Aracaju | https://09.stmip.net:2146/stream | Sergipe (SE) | Brasil | 1 | https://play-lh.googleusercontent.com/np17bkw7DMEgJOF3T0p9ltnWRX_Mk-EZC88HNs954adsDDE0TJ9qEHedq5AoFEeSy6Ijmrr6d7rm7He9oVjNbQ=s0-br30
+
+101,1 FM | https://5aa7a31caf15d.streamlock.net:1950/live/aperipeam/playlist.m3u8 | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1zKFWnN1znQbWIvML8_PQX96FgxCq--7c-_eFEMfntw&s=10
+
+103 FM 103.1 - Tá Na 103, Tá Bom Demais! | https://stm1.voxcast.com.br:7030/stream | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9I2mlkIS806fVLR6GMVxpJS2DPVko7wZBiKJbIw9zyQ&s=10
+
+Aperipê FM 106.1 | https://5aa7a31caf15d.streamlock.net:1950/live/aperipefm/playlist.m3u8 | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQh_3wet1yzmO1wFAXFAa2F--MjZnW6Y7DRmqK0tUMPg&s=10
+
+FM Sergipe 95.9 | https://08.stmip.net:8012/stream | Sergipe (SE) | Brasil | 0 | https://play-lh.googleusercontent.com/GBMt6MtCXeFJBy0pdeIIsOXT_Wmy_QkxKfDH-aTYNqzacIX_AxU-c4RF05ZFYrXJBMAzslJvBn_W3G_J5GMojw
+
+Fan 99.7 FM - Em sintonia com você! | https://08.stmip.net:7114/; | Sergipe (SE) | Brasil | 0 | https://br.radio.net/175/radio-fan-997-fm.png?version=26a113b437e3861a21edc84f5838b59da65bd66b
+
+Imprensa FM 105.9 | https://stm3.srvif.com:7432/stream | Sergipe (SE) | Brasil | 0 | https://img.radios.com.br/radio/xl/radio272352_1762866453.jpg
+
+Jovem Pan FM 88.7 | https://8060.brasilstream.com.br/stream | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIG0PhYALI6aTjs5KPNdKNJyy_SZUB-5mgltNT6LzYdg&s
+
+Metropolitana FM 90.5 | https://ice-br.fabricahost.com.br/play/metropolitanaaracaju | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRme_-bg5QVGaUdPQ8A4iIdlbZohpXhkZSwv7dyPAlIxA&s=10
+
+Novabrasil FM 93.5 | https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_ARACAJUAAC.aac | Sergipe (SE) | Brasil | 0 | https://static.mytuner.mobi/media/tvos_radios/156/nova-brasil-935-aracaju.66b4bf1a.png 
+
+Rede Aleluia 98.1 FM | https://station.azrmcsoftbroadcast.com.br/listen/radio_aracaju/rd_aracaju | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMrYYnSGp7ecRPJM5Zt1TkNv5lJ2hKcIenoxlL8XktIQ&s=10
+
+Rio FM 102.3 | http://1.stmip.net:8010/;stream/1 | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-bViqCXKmBmKigUd9gfN-E34TOvNDUviGLv22pt_2sA&s=10
+
+Rádio Alese / Rádio Senado 103.9 FM | https://www12.senado.leg.br/radiosenado/fmaac/playlist.m3u8 | Sergipe (SE) | Brasil | 0 | https://www.cxradio.com.br/img/Radio/Logo/b299011667e4efae5258c8ee295d47db.webp
+
+Cultura 107.5 FM | https://live.paineldj.com.br/proxy/cultura670hd?mp=/stream | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvy38iAWt47aT6oOhGdFpuN9oltRaIdNLnff4JPSrAgw&s
+
+Jornal 91.3 FM | https://str1.streamhostpg.com.br:8124/stream | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrapESZ71BNSazie0jyMhdcBi1c8F5-J8FY6ArMp6sag&s
+
+UFS FM 104.7 | http://radio.ufs.br:8000/stream | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI9I4h3BXNrMEk3Z_cd4CnNTwpz15np6KueEJxmERwCQ&s=10
+
+Sara Brasil FM 97.1 | https://hts07.brascast.com:13500/live | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUUzv_c-PWmXySR77H_jnpakkgmofdzQhnfqfuJAClUQ&s=10
+
+Xodó FM 89.9 | https://09.stmip.net:2824/stream | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1dDgwBOx5Yk71Azx1050SMt4PQ6HRk4jD26Vgr0lXpw&s
+
+Lagamar FM 95.5 - Boquim | https://shout35.crossradio.com.br:18098/1; | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTtxiIderIV1rdM4h5Wa9hipzRYJq-_DUtc08yfI7hJQ&s=10
+
+Xingó FM 98.7 - Canindé de São Francisco | https://8406.brasilstream.com.br/stream | Sergipe (SE) | Brasil | 0 | https://img.radios.com.br/radio/xl/radio18436_1553796844.jpg
+
+Mega FM 101.5 - Capela | https://servidor23-5.brlogic.com:7024/live | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRseNJxDk_UNn6Qf9yNR_IRuXPKgVGf1V8P_kTcM1CLOA&s=10
+
+Sim FM 94.3 - Carmópolis | http://08.stmip.net:7116/; | Sergipe (SE) | Brasil | 1 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb5TjvEkKvTOxUupoOLEdFQELIBsdkkjAvGMG-Vrtwwg&s=10
+
+Xodó FM 90.7 - Cristinápolis | https://1.stmip.net:2042/stream | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0KMMpRi8rVf3NHArznHW9-7e5vgKXMRIMJBPOyWNSCg&s
+
+Rio FM 101.5 - Estância | http://1.stmip.net:8086/; | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnWpKtCXrKnbswCakfq21WiTiv3kaoimu3dsZSctxqgA&s=10
+
+Esperança 92.7 FM - Estância | https://s30.maxcast.com.br:9028/live | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn29KoQfHtgLPicSMo5WAo96kyHCdjYHCqKz1-epYs7w&s
+
+Educadora 89.5 FM - Frei Paulo | https://str1.streamhostpg.com.br:8016/stream | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRro_mtViyr96ylZq6do406PXfohCUWsP2awrMxwUSyeQ&s=10
+
+Capital FM 101.7 - Itabaiana | https://hts09.brascast.com:8604/live | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFQmlIl72lpi6NiOYK52voslp9iP0jS-2w6Qza00mKeQ&s=10
+
+FM Itabaiana 93.1 - Itabaiana | https://streaming.livespanel.com:20931/itabaianafm | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt-hMP_UzeQVKiHBvbIuFiFEvVEBKQwVuOY6OvEnVnIA&s
+
+Nova Princesa FM 99.3 - Itabaiana | http://1.stmip.net:8048/stream | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC-AH3_Tg12oqK5D5A41ly4jhVS_Z--khbB7sYFPflng&s=10
+
+Princesa da Serra FM 97.5 - Itabaiana | https://player.painelvox.com/player-ssl/8522/ | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFwcpedJu8K06Uu2691u1hIAA3MtdI_Q-CyW5GTkPnNA&s
+
+94 FM Aparecida 94.7 - Lagarto | https://r11.ciclano.io/proxy/radiofm2/stream | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeqB2Bicq5HDCNvJRxGPptCbo733ZpQMyupXpoBz8alw&s=10
+
+Eldorado FM 100.7 - Lagarto | https://paineldj6.com.br:20025/live | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe23lxD1X92vX6Td8yyVJ8hTICUQriV4GWYHTHgqCRRw&s=10
+
+102.7 FM - Lagarto | https://r17.ciclano.io/proxy/radiopro/stream | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKDPQAAjakN1IgmRTLRbiwDi4wDPo8Rtbs1-xD71SIDA&s=10
+
+Atalaia 96.9 - Lagarto | https://ice.fabricahost.com.br/atalaia96fm | Sergipe (SE) | Brasil | 0 | https://img.radios.com.br/radio/xl/radio283566_1774900291.png
+
+Sergimix FM 93.9 - Lagarto | https://1.stmip.net:2022/stream | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ65cLhLj1sqztdkroeLGel3lszIgCBZd58DOd8coL5uA&s=10
+
+FM Boca da Mata 104.9 - Nossa Senhora da Glória | https://servidor37.brlogic.com:8382/live | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwanOT-rHustsXfX7cbw0sVMWiPFeTkbjajwo0f40I0Q&s
+
+Xodó FM 98.9 - Nossa Senhora da Glória | https://13.stmip.net:2328/stream | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhl2tD73mimx700hS5G3viKNt3yCYd9R4i5H_3ulPMQw&s
+
+Rio FM 89.1 - Porto da Folha | http://1.stmip.net:8088/; | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtu7PPaNjMKCXFs_U63n1Nj8jpK89ZcEg9fI0cNgsiXA&s=10
+
+Xodó FM 102.9 - Propriá | https://08.stmip.net:2312/stream | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSphuN2RRfm3Uvah2OGXg24AQ-3yFNF5e0o2cH7LrhEgw&s
+
+Tropical FM 104.1 - Simão Dias | https://servidor29-5.brlogic.com:8774/live?source=website | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOCpsmxnw5Z9gQ21aWO2TwEh-c3ItqPVIFi-iEzACS4Q&s=10
+
+Luandê FM 98.5 - Tobias Barreto | http://206.42.47.131:8000/stream | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFDCx2RneacLx3ZRVjOVI6EODs5z5Qfd7zSIc7EXz1VA&s=10
+
+Tobias Barreto FM 87.9 - Tobias Barreto | http://cast.hoost.com.br:8244/stream | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTISKU37SKlL5l3t5g7oz6-WXlZdXbT2qrjHtvE3g_ZsA&s
+
+Xodó AM 1520 - Tobias Barreto | https://09.stmip.net:8346/stream | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWJZBWO0k9AJLu9s8hoxPgTNJprwpNNvsKXGwgsYHqzg&s=10
+
+Boa FM Aracaju | https://s07.maxcast.com.br:8074/live | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAaE4Zpid-OlBALfRucO5r8ZXpv6dJJib69zcgyerP_w&s
+
+LTS Web Rádio | http://uk3freenew.listen2myradio.com:39449/;streamType=mp3; | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0GgZNMzKivOJ6yOTHi3YYsHteQE5rVntwashNhJ5etg&s
+
+Observatório Radio Web | https://observatoriosergipe.com.br/radio/live.mp3 | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROdwkcY0VSabmyzGJQEl_J5W1MPaqhbMzajGclfaW4Mw&s
+
+Web Rádio Arauto da Imaculada | https://servidor34-1.brlogic.com:8090/live | Sergipe (SE) | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYi9Db4Nm3ZQXnE8UgYg_XTN254e5nmM679qrrxCt2yQ&s
+
+
+
+
+
+
+
+
+
+
+# ------------------------------ PORTUGAL ------------------------------------
+
+# Lisboa
+Rádio RFM 93.2 | https://23603.live.streamtheworld.com/RFMAAC.aac | Lisboa | Portugal | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQulbt8mD9xq7zSfkivf-rQNKtgF_SA4BjH4AtY4WeaDg&s=10
+
+Rádio Comercial | https://stream-icy.bauermedia.pt/comercial.mp3 | Lisboa | Portugal | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8fVbGOEEFA3AQ3aqxLQChBGJgu_pLJrnTMvzdthrFHQ&s=10
+
+M80 Rádio | https://stream-icy.bauermedia.pt/m80.mp3 | Lisboa | Portugal | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcq0wsSEGvCL5hsfsrX3JsG-IKMM2STRwWOq-_GrDlwg&s=10
+
+TSF Rádio Notícias | https://directo.tsf.pt/tsfdirecto.mp3 | Lisboa | Portugal | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZi32KcNs9x8nQLDFkPqOf7sYb21RJAGiGVZ0iSukqNQ&s
+
+Rádio Renascença | https://22593.live.streamtheworld.com/RADIO_RENASCENCAAAC.aac | Lisboa | Portugal | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1roqooUqvb0nlerRnpbG_zOMYzQWtxcH0mMaUPviXrA&s=10
+
+Antena 3 | https://radiocast.rtp.pt/antena380a.mp3 | Lisboa | Portugal | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT15UnxajGRfpfy9q4WsV0e6h7QSF9ob2iFelJDgXe6zg&s=10
+
+Cidade FM | https://stream-icy.bauermedia.pt/cidade.mp3 | Lisboa | Portugal | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfW1Vb9RHCbaeZDsfrtrO5u3z-fYGO7UZNs10WZPiF5g&s=10
+
+Smooth FM - Ouça a Smooth! | https://stream-icy.bauermedia.pt/smooth.mp3 | Lisboa | Portugal | 1 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb-9t42EFVY5_26BXsESxZTrZkfNKbD7P3rU9R8jP0WQ&s=10
+
+Smooth FM Music - Ouça a Smooth! | https://stream-icy.rayo.pt/smooth.aac? | Lisboa | Portugal | 0 | https://static.mytuner.mobi/media/tvos_radios/033/smooth-fm.2a3c5735.png
+
+
+
+
+
+
+
+
+# Porto
+Rádio Nova Era | https://centova.radio.com.pt/proxy/478?mp=/stream | Porto | Portugal | 0 | https://img.radios.com.br/radio/xl/radio8730_1685023705.jpg
+ 
+Rádio XL | https://radios.justweb.pt/8002/stream | Porto | Portugal | 0 | https://static2.mytuner.mobi/media/tvos_radios/uZ278a9wFw.png
+
+
+
+
+# ------------------------------- ESPANHA ------------------------------------
+
+# Madrid
+esRadio | https://libertaddigital-radio-live1.flumotion.com/libertaddigital/ld-live1-low.mp3 | Madrid | Espanha | 0 | https://cdn-profiles.tunein.com/s111410/images/logog.jpg?t=1
+
+LOS 40 Principales | https://playerservices.streamtheworld.com/api/livestream-redirect/Los40.mp3 | Madrid | Espanha | 0 | https://br.radio.net/175/los40costarica.png?version=6fdefc5311654fd684679c9e3cbb90e1340febf7
+
+Cadena 100 | http://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3 | Madrid | Espanha | 0 | https://br.radio.net/175/cadena100.jpeg?version=9f83750a7e3b7f0fcf853bae008277cbbb997aed
+
+Cadena SER | http://playerservices.streamtheworld.com/api/livestream-redirect/CADENASER.mp3 | Madrid | Espanha | 0 | https://br.radio.net/300/cadenaser.jpeg?version=10e72648cba030e71f9bbd9c6de4d7fd458df13b
+
+1000 Hits 80s | http://c2.auracast.net:8048/stream | Madrid | Espanha | 0 | https://www.worldsradio.com/main.png
+
+
+
+
+
+# Barcelona
+Cadena SER Barcelona | https://playerservices.streamtheworld.com/api/livestream-redirect/SER_BARCELONA.mp3 | Barcelona | Espanha | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfjOYuDUBO8qkEdjzphmFhkLQBwIAyVxdiEFnePyefdw&s
+
+RAC1 | https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_1.mp3 | Barcelona | Espanha | 0 | https://img.radios.com.br/radio/lg/radio10009_1580388826.jpg
+
+
+
+
+
+# Ibiza
+Café del Mar | https://streams.radio.co/se1a320b47/listen | Ibiza | Espanha | 0 | https://media.pcradio.app/media/logos/180/43377/logo_bsPt0t12Xw.jpg?v=20260529-media-restore
+
+Ibiza Global Radio | http://ibizaglobalradio.streaming-pro.com:8024/ | Ibiza | Espanha | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk7DPtplzU_R1ObQtYEqluxl0YEVtEicKalu_nafkYJiq_4VflLgMOGvg&s=10
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# -------------------------------- ITÁLIA ------------------------------------
+
+# Roma
+Rai Radio 1 | http://icestreaming.rai.it/1.mp3 | Roma | Itália | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-5Ckr6m_1yvN111_dyQa0QGoLZBTzu_TaMvU009Je6Q&s=10
+
+Rai Radio 2 | http://icestreaming.rai.it/2.mp3 | Roma | Itália | 0 | hhttps://img.radios.com.br/radio/xl/radio12645_1508757974.jpg
+
+Rai Radio 3 | http://icestreaming.rai.it/3.mp3 | Roma | Itália | 0 | https://img.radios.com.br/radio/xl/radio25618_1587651350.jpg
+
+
+
+
+
+# Milão
+Radio 105 | https://icecast.unitedradio.it/Radio105.mp3 | Milão | Itália | 0 | https://img.radios.com.br/radio/xl/radio20423_1557757043.jpg
+
+Virgin Radio Italia | http://icecast.unitedradio.it/Virgin.mp3 | Milão | Itália | 0 | https://img.radios.com.br/radio/xl/radio24402_1790186767.jpg
+
+R101 FM | http://icecast.unitedradio.it/r101 | Milão | Itália | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgN3bBJ9-4zzcH2rccvEHo_iIuRZ1pSyhe7rU6a6KkCA&s=10
+
+
+
+
+
+
+
+# Nápoles
+Radio Kiss Kiss | http://wma08.fluidstream.net:4610/ | Nápoles | Itália | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzaGH39ue6syeNZq1jcyt9RM7BxQdTKjsUVbBLGgtbH-M9XBkaVkw0V5Q&s=10
+
+
+
+
+
+
+
+
+
+# ------------------------------- MÉXICO -------------------------------------
+
+# Cidade do México
+LOS 40 México | http://26733.live.streamtheworld.com/LOS40_MEXICO_SC | Cidade do México | México | 0 | https://br.radio.net/175/los40.png?version=54c27fcfb3c0f76707bea8e6f51041faddf21cf2
+
+La Ke Buena 92.9 | https://playerservices.streamtheworld.com/api/livestream-redirect/KEBUENAAAC.aac | Cidade do México | México | 0 | https://cdn.radoxo.com/images/mexico/ke-buena-ciudad-de-mexico.webp?v=1791194402
+
+Alfa 91.3 | https://playerservices.streamtheworld.com/api/livestream-redirect/XHFAJ_FMAAC.aac | Cidade do México | México | 0 | https://img.radios.com.br/radio/xl/radio4845_1486748063.jpg 
+
+MIX 106.5 | https://19253.live.streamtheworld.com:443/XHDFMFMAAC.aac | Cidade do México | México | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7Zj8afYVpRpApjdQd1qIYxcNwpqTPupur8v9L3w10HQ&s=10
+
+Convoy Network | https://live.convoynetwork.com/stream | Cidade do México | México | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStTvcBy-hZoBADL7mOEDni2gPGlVkFuGnkH5ciO0vrbw&s=10
+
+
+
+
+
+# Guadalajara
+Fiesta Mexicana 92.3 | https://stream.promomedios.com:8002/stream | Guadalajara | México | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPQlaFHDpUcDGcFWwcNfWVkGknTgXC0MnXZ_4sBrWWCspy7t1DxMIqEVeN&s=10
+
+
+
+
+
+
+
+
+
+
+
+# -------------------------------- CHILE -------------------------------------
+
+# Santiago
+Radio Cooperativa | https://unlimited3-cl.dps.live/cooperativafm/mp3/icecast.audio | Santiago | Chile | 0 | https://img.radios.com.br/radio/xl/radio6502_1536838819.jpg
+
+ADN Radio | https://playerservices.streamtheworld.com/api/livestream-redirect/ADNAAC.aac | Santiago | Chile | 0 | https://www.radio.net/300/adnradiochile.png?version=b5e18feba34383bfb3f1f5dbc8a6eb04a7b041b1
+
+Radio Futuro | https://playerservices.streamtheworld.com/api/livestream-redirect/FUTUROAAC.aac | Santiago | Chile | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTej-nxF0JhuMxFSKxLzCQOq-pKdSKjI1DCKKU8eWjoajop5edMjY7PdGfZ&s=10
+
+LOS 40 Chile | https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CHILEAAC.aac | Santiago | Chile | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ZqF8lQBheBX0ReJmrz8TFALOboMwFpWqizy0Pu5I_Q&s
+
+Radio Pudahuel | http://26593.live.streamtheworld.com/PUDAHUEL_SC | Santiago | Chile | 0 | https://static-media.streema.com/media/cache/f3/19/f319d0d6cbd0e737b02f62f9deb0943f.png
+
+
+
+# Valparaíso
+Bio Bio Valparaíso | http://unlimited11-cl.dps.live/biobiovalparaiso/aac/icecast.audio | Valparaíso | Chile | 0 | https://pbs.twimg.com/profile_images/1440776903506345988/x8jP6UU1_400x400.jpg
+
+
+
+
+
+
+
+
+
+
+
+# ------------------------------ COLÔMBIA ------------------------------------
+
+# Bogotá
+Caracol Radio | https://playerservices.streamtheworld.com/api/livestream-redirect/CARACOL_RADIOAAC.aac | Bogotá | Colômbia | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS47G4DJULV7cj4qlt24pbA6ytvtINpgX0j1h3lmb7Ijg&s=10
+
+Blu Radio | https://playerservices.streamtheworld.com/api/livestream-redirect/BLURADIO.mp3 | Bogotá | Colômbia | 0 | https://radiofm.com.co/wp-content/uploads/2025/07/Blu-Radio-Bogota-M.jpg
+
+LOS40 Colômbia | https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_COLOMBIAAAC.aac | Bogotá | Colômbia | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvbOjdrAo9-_-FrLBU47Pv2ITKefaffXgQORfqDdxAGUWT_VWWcuwZzuGO&s=10
+
+Radiónica | http://shoutcast.rtvc.gov.co:8010/; | Bogotá | Colômbia | 0 | https://radiofm.com.co/wp-content/uploads/2025/07/Radionica.png.webp
+
+
+
+
+# Medellín
+Olímpica Stéreo 104.9 | https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_MEDELLINAAC.aac | Medellín | Colômbia | 0 | https://static2.mytuner.mobi/media/tvos_radios/393/medellin-stereo.09e8778d.jpg
+
+
+
+
+
+
+
+
+
+
+
+
+
+# ---------------------------- ESTADOS UNIDOS --------------------------------
+
+# Nova York
+Z100 | https://stream.revma.ihrhls.com/zc1469 | Nova York | Estados Unidos | 0 | https://yt3.googleusercontent.com/ytc/AIdro_kDSLOG-SJsszolbp2cOTKGO3aAQaorkTCNpgpZsUlwdA=s900-c-k-c0x00ffffff-no-rj
+
+Classic Vinyl HD | https://icecast.walmradio.com:8443/classic | Nova York | Estados Unidos | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiaBeMHu0rqAxwf9XQKiPywD7HLDgh-Ulh-MgnMBAUQw&s=10
+
+
+
+
+# Los Angeles
+KIIS FM 102.7 | https://stream.revma.ihrhls.com/zc185 | Los Angeles | Estados Unidos | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXBpOO78Jc8dfb7uNjEZcQAV_8atw2czc5FXcd03U1TtTg_gJJvPjDG-Y&s=10
+
+
+
+
+# Paradise (CA)
+Radio Paradise | https://stream.radioparadise.com/aac-320 | Paradise (CA) | Estados Unidos | 0 | https://img.radios.com.br/radio/xl/radio25716_1695046155.jpeg
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# -------------------------------- CANADÁ ------------------------------------
+
+# Toronto
+CFRB News/Talk 1010 | http://29324.live.streamtheworld.com/CFRBAMAAC_SC | Toronto | Canadá | 0 | https://br.radio.net/175/cfrb.png?version=8a9fd15c6d1e7879f1cbbd42b97171eb53ca419b
+
+CTV News Audio | http://26103.live.streamtheworld.com/TV_CTV_NEWSAAC_SC | Toronto | Canadá | 0 | https://i0.wp.com/bayview-news.com/wp-content/uploads/2016/09/CTV_News_Toronto2.jpg?fit=1000%2C1000&ssl=1&w=640
+
+Smooth Jazz Deluxe | https://cast1.torontocast.com:4490/; | Toronto | Canadá | 0 | https://i.scdn.co/image/ab67616d0000b273e6c0066bfa92b01818baa2b9
+
+
+
+# Montreal
+WEFUNK Radio | https://s-14.wefunkradio.com:8443/wefunk64.mp3 | Montreal | Canadá | 0 | https://www.radio.net/300/wefunk.png?version=44b575ecd3b35af7235dcdca383bf42165ef3ccd
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# ---------------------------- REINO UNIDO -----------------------------------
+
+# Londres
+BBC World Service | https://stream.live.vc.bbcmedia.co.uk/bbc_world_service | Londres | Reino Unido | 0 | https://br.radio.net/175/bbcworldservice.jpeg?version=70ca26a2b918b7e64f3521d7602f999eed2e4baa
+
+Capital FM | http://media-ice.musicradio.com/CapitalMP3 | Londres | Reino Unido | 0 | https://br.radio.net/175/capitalwirral.png?version=eb3a55298bc023212aa9321dc976cdd6bc1b5d43
+
+Heart London | http://ice-sov.musicradio.com/HeartLondonMP3 | Londres | Reino Unido | 0 | https://www.radio.pt/300/heartlondon.png?version=87f5e5fb9791346927cf617a5be205f5a86a8c15
+
+Classic FM | http://media-ice.musicradio.com/ClassicFMMP3 | Londres | Reino Unido | 0 | https://www.globalplayer.com/assets/track-placeholders/classicfm.jpg
+
+Rádio X London | https://media-ssl.musicradio.com/RadioXLondon | Londres | Reino Unido | 1 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlklA9W6t4dxGNLn9EueoYpWdJH8OZv6kKqcZgkIRTZQQe8HfmxEwBehXs&s=10
+
+#XXXX | XXXX | Londres | Reino Unido | 0 | XXXXX
+#XXXX | XXXX | Londres | Reino Unido | 0 | XXXXX
+#XXXX | XXXX | Londres | Reino Unido | 0 | XXXXX
+#XXXX | XXXX | Londres | Reino Unido | 0 | XXXXX
+#XXXX | XXXX | Londres | Reino Unido | 0 | XXXXX
+#XXXX | XXXX | Londres | Reino Unido | 0 | XXXXX
+#XXXX | XXXX | Londres | Reino Unido | 0 | XXXXX
+#XXXX | XXXX | Londres | Reino Unido | 0 | XXXXX
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# ------------------------------- IRLANDA ------------------------------------
+
+# Dublin
+RTÉ Radio 1 | http://icecast.rte.ie/radio1 | Dublin | Irlanda | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh6ueMkgT9v3XfOlxta2HzZKVPUQLTgFVJ8n6WIPkqUA&s=10
+
+Newstalk | https://edge.audioxi.com/NT | Dublin | Irlanda | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJhv41L7oUsAbOb5qRpROl81GhFZ19Ea_udlAAXIo5wA&s
+
+FM104 | https://wg.cdn.tibus.net/fm104MP3128 | Dublin | Irlanda | 0 | https://upload.wikimedia.org/wikipedia/commons/c/cb/FM104_logo_tile.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original
+
+Radio Nova 100 | https://playerservices.streamtheworld.com/api/livestream-redirect/RADIONOVA.mp3 | Dublin | Irlanda | 0 | https://uk.radio.net/300/radionova100fm.png?version=1cb00913a7f521826c7d99376c2a04f00a8a2f8b
+
+
+
+
+
+
+
+
+
+
+
+
+# ------------------------------- FRANÇA -------------------------------------
+
+# Paris
+
+FIP | https://icecast.radiofrance.fr/fip-hifi.aac | Paris | França | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgr8end49yuYm_HnwzVYrt276ZvG-IWWsdquHPusWskg&s=10
+
+France Inter | https://icecast.radiofrance.fr/franceinter-hifi.aac | Paris | França | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3eSbikiq_4r_g5EwlOVCkt54FffMhV0Fhovt1hXDPQA&s=10
+
+France Info | https://icecast.radiofrance.fr/franceinfo-hifi.aac | Paris | França | 0 | https://br.radio.net/300/franceinfo.png?version=5b05d3686df5be2dc66fb5b6c8052f42eb7e6a4e
+
+Radio Nova | http://novazz.ice.infomaniak.ch/novazz-128.mp3 | Paris | França | 0 | https://br.radio.net/300/franceinfo.png?version=5b05d3686df5be2dc66fb5b6c8052f42eb7e6a4e 
+
+Skyrock | http://icecast.skyrock.net/s/natio_mp3_128k | Paris | França | 0 | https://img.radios.com.br/radio/xl/radio17605_1542803940.png
+
+
+
+
+
+
+
+
+# ------------------------------ ALEMANHA ------------------------------------
+
+# Berlim
+Deutschlandfunk | https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3 | Berlim | Alemanha | 0 | https://br.radio.net/300/deutschlandfunk.png?version=d59236c40cad3a6b1369273583ac6397e442e93a
+
+Deutschlandfunk Kultur | https://st02.sslstream.dlf.de/dlf/02/128/mp3/stream.mp3 | Berlim | Alemanha | 0 | https://br.radio.net/175/dlfkultur.png?version=fda529f73ae10b3280e5a1d06ca770dd40c36085
+
+
+
+
+
+# Munique
+Bayern 3 | https://dispatcher.rndfnk.com/br/br3/live/mp3/mid | Munique | Alemanha | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPYiMxHWVUa-j1-X-3waev5112sAHbrfrN1CKIUhKpGA&s=10
+
+Rock Antenne | http://mp3channels.webradio.rockantenne.de/rockantenne | Munique | Alemanha | 0 | https://br.radio.net/300/rockantenne.png?version=b8481496800b9238b74aeab1b2868fc2af92c717
+
+
+
+
+
+# Hamburgo
+NDR 2 | https://icecast.ndr.de/ndr/ndr2/niedersachsen/mp3/128/stream.mp3 | Hamburgo | Alemanha | 0 | https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/NDR_2_Logo_%28bis_2001%29.svg/250px-NDR_2_Logo_%28bis_2001%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail
+
+
+
+
+# Stuttgart
+Radio Regenbogen Guns N'Roses | https://stream.regenbogen2.de/gunsnroses/aac-128/twl | Stuttgart | Alemanha | 1 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa_UfA0xCMCTuY2F5or_Daa5Tfx7s_bpQXV_JB_wjQFA&s
+
+
+#XXXX | XXXX | Munique | Alemanha | 0 | XXXX
+#XXXX | XXXX | Munique | Alemanha | 0 | XXXX
+#XXXX | XXXX | Munique | Alemanha | 0 | XXXX
+#XXXX | XXXX | Munique | Alemanha | 0 | XXXX
+
+
+
+
+
+
+
+
+
+
+
+
+# ------------------------------- HOLANDA ------------------------------------
+
+# Amsterdã
+
+NPO Radio 1 | http://icecast.omroep.nl/radio1-bb-mp3 | Amsterdã | Holanda | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWlR7R-yQCLTbcaLALoofJYjzvOKanQee6yPPNcuZ9FQ&s
+
+NPO Radio 2 | http://icecast.omroep.nl/radio2-bb-mp3 | Amsterdã | Holanda | 0 | https://tudoradio.com/img/uploads/radios/68be3b5f62621.png
+
+Radio 538 | https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO538.mp3 | Amsterdã | Holanda | 0 | https://au.radio.net/300/538nonstop.png?version=cec80069911b3a1368c85282470a7f0a92798a06
+
+Qmusic | https://icecast-qmusicnl-cdp.triple-it.nl/Qmusic_nl_live_96.mp3 | Amsterdã | Holanda | 0 | https://tudoradio.com/img/uploads/radios/68be33f9471b9.png
+
+Sublime FM 90.4 | https://playerservices.streamtheworld.com/api/livestream-redirect/SUBLIME.mp3? | Hilversum | Holanda | 1 | https://non-stop-radio.blr1.cdn.digitaloceanspaces.com/new_images/radio/46656.jpeg
+
+
+#XXX | XXXXX | Amsterdã | Holanda | 0 | XXXX
+#XXX | XXXXX | Amsterdã | Holanda | 0 | XXXX
+#XXX | XXXXX | Amsterdã | Holanda | 0 | XXXX
+#XXX | XXXXX | Amsterdã | Holanda | 0 | XXXX
+#XXX | XXXXX | Amsterdã | Holanda | 0 | XXXX
+#XXX | XXXXX | Amsterdã | Holanda | 0 | XXXX
+#XXX | XXXXX | Amsterdã | Holanda | 0 | XXXX
+
+
+
+
+
+
+
+
+
+
+
+# ------------------------------ AUSTRÁLIA -----------------------------------
+
+# Sydney
+
+2GB Sydney | http://playerservices.streamtheworld.com/api/livestream-redirect/2GB.mp3 | Sydney | Austrália | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTko6tKggXgL0kuc7t0mTH0H_tJH1kRRfmpasdTT6kh0r5i78SrzAmUf90&s=10
+
+ABC NewsRadio | http://abc.streamguys1.com/live/newsradio/icecast.audio | Sydney | Austrália | 0 | https://cdn-profiles.tunein.com/s7016/images/logog.png?t=1662146979000
+
+Triple J | http://abc.streamguys1.com/live/triplejnsw/icecast.audio | Sydney | Austrália | 0 | https://cdn-radiotime-logos.tunein.com/s25508g.png
+
+SBS Chill | http://sbs-ice.streamguys1.com/sbschill | Sydney | Austrália | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToIELx_7QfLNNGqBYrxuuibUhn6i62CbXxYJVHeMEeTNEp5r-zpXM39399&s=10
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Melbourne
+
+3AW 693 AM | http://playerservices.streamtheworld.com/api/livestream-redirect/3AW.mp3 | Melbourne | Austrália | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbSvJhxTVkctV1d4j4yJSrpW6JXgxMboHP83WVwt59JA&s
+
+
+
+
+
+
+
+
+# -------------------------------- JAPÃO -------------------------------------
+
+# Tóquio
+
+Listen.moe J-Pop | https://listen.moe/fallback | Tóquio | Japão | 0 | https://pbs.twimg.com/profile_images/792630035832266752/mmry-djk_400x400.jpg
+
+Japan Hits (Asia DREAM) | http://quincy.torontocast.com:2020/stream.mp3 | Tóquio | Japão | 0 | https://static2.mytuner.mobi/media/tvos_radios/759/japan-hits-asia-dream-radio.519b2090.jpg
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# ------------------------------- URUGUAI ------------------------------------
+
+# Montevidéu
+
+Del Sol FM | http://radio.dl.uy:9950/radio | Montevidéu | Uruguai | 0 | https://cdn-radiotime-logos.tunein.com/s13953g.png
+
+Oceano FM | https://oceano-2.nty.uy/ | Montevidéu | Uruguai | 0 | https://img.radios.com.br/radio/xl/radio8287_1512058193.jpg 
+
+El Espectador 810 | https://espectador-1.nty.uy/ | Montevidéu | Uruguai | 0 | https://tudoradio.com/img/uploads/radios/66a302e22fbe1.png
+
+Radio Carve | https://streamingcasazorrilla.innovanexo.com:8000/radiocarve850.mp3 | Montevidéu | Uruguai | 0 | https://img.radios.com.br/radio/xl/radio8232_1590759112.jpg
+
+
+
+
+
+
+
+
+
+
+
+# -------------------------------- PERU --------------------------------------
+
+# Lima
+RPP Noticias | https://mdstrm.com/audio/5fab3416b5f9ef165cfab6e9/icecast.audio | Lima | Peru | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ8LjT9uqJNewhp8rqdrmoX6M6OvgSx_DVptS0i1E3Ag&s=10
+
+Radio Panamericana | https://mdstrm.com/audio/6598b62dded1380470f4e539/icecast.audio | Lima | Peru | 0 | https://static2.mytuner.mobi/media/tvos_radios/011/panamericana-radio.4b85210f.png
+
+Radio Corazón 94.3 | https://mdstrm.com/audio/5fada514fc16c006bd63370f/icecast.audio | Lima | Peru | 0 | https://i1.sndcdn.com/artworks-mMuQ6Ndi9I63Vck4-jhBPPQ-t500x500.jpg
+
+La Mega 96.7 | https://mdstrm.com/audio/5fada56fe4e09508207a7951/icecast.audio | Lima | Peru | 0 | https://img.radios.com.br/radio/xl/radio173075_1612355599.png
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Studio Souto
+Roberto Carlos - Studio Souto | https://centova5.transmissaodigital.com:20032/stream | Rádio Studio Souto | Brasil | 1 | https://play-lh.googleusercontent.com/p7fibV8JSVjwMGLnJG1kyULWHerndqW9LZ070oBV1LMSmEAcYUEHscjiTCcjjEox2VYYb7TeXBJVxIV-Fernk04=w526-h296-rw
+
+Rock Clássico | https://centova5.transmissaodigital.com:20033/stream? | Rádio Studio Souto | Brasil | 1 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXiOTZdueLaBzJV137hXgQ9EV1Spo4kPBlpFidkn1JXg&s=10
+
+Love Songs | https://centova5.transmissaodigital.com:20022/; | Rádio Studio Souto | Brasil | 0 | https://img.radios.com.br/radio/xl/radio39048_1470684739.jpg
+
+Studio Do Amor | https://centova5.transmissaodigital.com:20038/; | Rádio Studio Souto | Brasil | 0 | https://img.radios.com.br/radio/xl/radio38809_1470245057.jpg
+
+Discoteca 70s | https://centova5.transmissaodigital.com:20013/stream? | Rádio Studio Souto | Brasil | 0 | https://img.radios.com.br/radio/xl/radio39034_1470682542.jpg
+
+Saudade Anos 80 | https://centova5.transmissaodigital.com:20035/stream? | Rádio Studio Souto | Brasil | 0 | https://br.radio.net/300/studiosoutosaudade80s.png?version=93d4210e32c1aca5c065e547d6d3b886ca992b12
+
+MPB | https://centova5.transmissaodigital.com:20025/stream? | Rádio Studio Souto | Brasil | 0 | https://img.radios.com.br/radio/xl/radio39049_1470684855.jpg
+
+Versão Brasileira | https://centova5.transmissaodigital.com:20043/; | Rádio Studio Souto | Brasil | 0 | https://img.radios.com.br/radio/xl/radio39063_1470689912.jpg
+
+Boleros | https://centova5.transmissaodigital.com:20009/; | Rádio Studio Souto | Brasil | 0 | https://img.radios.com.br/radio/xl/radio38912_1470331089.jpg
+
+Jovem Guarda | https://centova5.transmissaodigital.com:20021/stream | Rádio Studio Souto | Brasil | 0 | https://img.radios.com.br/radio/xl/radio39047_1470684650.jpg
+
+Axé | https://centova5.transmissaodigital.com:20008/; | Rádio Studio Souto | Brasil | 0 | https://img.radios.com.br/radio/xl/radio38914_1470331216.jpg
+
+Megamix 80s | https://centova5.transmissaodigital.com:20023/; | Rádio Studio Souto | Brasil | 0 | https://img.radios.com.br/radio/xl/radio38810_1470245249.jpg
+
+Gospel | https://centova5.transmissaodigital.com:20028/; | Rádio Studio Souto | Brasil | 0 | https://static2.mytuner.mobi/media/tvos_radios/446/radio-studio-souto-gospel.354e8a71.jpg
+
+Smooth Jazz | https://centova5.transmissaodigital.com:20037/; | Rádio Studio Souto | Brasil | 0 | https://img.radios.com.br/radio/xl/radio39060_1470689595.jpg
+
+Reggae | https://centova5.transmissaodigital.com:20029/; | Rádio Studio Souto | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXyd4aW9u6zv7b8qZnUEcvYjkSZX-Lf8778JtF9bcSkcFh3exFrsubH1sj&s=10
+
+Brega Hits | https://centova5.transmissaodigital.com:20010/; | Rádio Studio Souto | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWM0SQLeLVDeeEbZC4AAPCUXot5-R76bemDEoYJP2mLoqMt8m1y4MZy3Vp&s=10
+
+Tecno Brega | https://centova5.transmissaodigital.com:20040/; | Rádio Studio Souto | Brasil | 0 | https://img.radios.com.br/radio/xl/radio39062_1470689803.jpg
+
+Rodeio | https://centova5.transmissaodigital.com:20034/; | Rádio Studio Souto | Brasil | 0 | https://img.radios.com.br/radio/xl/radio38814_1470245756.jpg
+
+Sertanejo Raízes | https://centova5.transmissaodigital.com:20030/; | Rádio Studio Souto | Brasil | 0 | https://img.radios.com.br/radio/xl/radio38808_1526043886.png
+
+Sertanejo Universitário | https://centova5.transmissaodigital.com:20042/; | Rádio Studio Souto | Brasil | 0 | https://img.radios.com.br/radio/xl/radio38848_1470318620.jpg
+
+Funk | https://centova5.transmissaodigital.com:20018/; | Rádio Studio Souto | Brasil | 0 | https://cdn-radiotime-logos.tunein.com/s229753g.png
+
+Country | https://centova5.transmissaodigital.com:20012/; | Rádio Studio Souto | Brasil | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHUvL9c59U_jxLUympBoB0G0ERTh1fJRMd8UJoXZjw2Zt1uBpoNBWAXpQ&s=10
+
+Electro House | https://centova5.transmissaodigital.com:20015/; | Rádio Studio Souto | Brasil | 0 | https://img.radios.com.br/radio/xl/radio33760_1485197319.jpg
+
+Techno | https://centova5.transmissaodigital.com:20039/; | Rádio Studio Souto | Brasil | 0 | https://img.radios.com.br/radio/xl/radio39061_1470689682.jpg
+
+Pagode | https://centova5.transmissaodigital.com:20027/; | Rádio Studio Souto | Brasil | 0 | https://img.radios.com.br/radio/xl/radio38845_1470257541.jpg
+
+Historinha Infantil | https://centova5.transmissaodigital.com:20020/; | Rádio Studio Souto | Brasil | 0 | https://img.radios.com.br/radio/xl/radio39065_1470690190.jpg
+
+#xxxxxx | xxxxxx | Rádio Studio Souto | Brasil | 0 | xxxxxxxx
+
+
+
+
+
+
+
+
+
+
+
+# Rádio Roberto Carlos
+Rádio Roberto Carlos | https://stream-282.surfernetwork.com/wqvsla6ylpotv? | Roberto Carlos | Brasil | 1 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP28wwTGcJR9h8sKbZduW0ivL4gj0e524iZErpuALUrQ&s=10
+
+
+
+
+
+
+
+
+# TRANSMISSÃO AO VIVO DIRETO DO ESTÚDIO   
+Rádio FM O Dia 100.5 - Alegria que Irradia | https://cdn.livespanel.com/live/fmodia/playlist.m3u8? | Transmissão ao vivo | Brasil | 1 | https://radiosbrasil.com.br/wp-content/uploads/elementor/thumbs/Radio-FM-o-Dia-qkiz652nb0sfop5owe6tmvw0whpl2in925f1tepudg.webp
+
+#XXXX | XXXXXX | Transmissão ao vivo | Brasil | 1 | XXXXXXXX
+
+
+
+
+
+
+
+
+# CANAIS GRÁTIS
+CNN Portugal (PT) | https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/CNN_Portugal.m3u8 | Canais grátis | Canais grátis | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiBBZRGr0kQp7SRB08pN2Xldx_38XJdY4LFQfeSUSLyw&s
+
+CNN Brasil (BR) | https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8 | Canais grátis | Canais grátis | 0 | https://yt3.googleusercontent.com/5YL-zwHIAMhDZkRYCxzcPJBI4UwN5cuthbsYdtaqvWelN1xer6VtAurbBtf6XVG7wrevPs_0=s900-c-k-c0x00ffffff-no-rj
+
+Euro news Portuguese (FR) | https://6e52fb8b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c1BvcnR1Z3Vlc19ITFM/playlist.m3u8 | Canais grátis | Canais grátis | 0 | https://yt3.googleusercontent.com/mzF9dxkU1hpd_zUYk626Cz_GzyzMUjFjhbVauEiKazpyuOtOx8gRhiiLWpsdeVaD2TTFOBE=s900-c-k-c0x00ffffff-no-rj
+
+ARTV (PT) | https://playout175.livextend.cloud/livenlin4/_definst_/2liveartvpub2/playlist.m3u8 | Canais grátis | Canais grátis | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs-SvRhWOtGGqWnzVNp0ZHhmr3m6uuKPK4VXmuMx_BYh3uz-EhmbKHTN4&s=10
+
+SIC Replay (PT) | https://production-fast-sic.content.okast.tv/fa2e8c4385712f9a7dce4ff2dcebac2e/channels/d9070446-8448-455e-8075-773b1ba12562/d47eae0f-ad77-414a-9a1d-2a6628ba18c3/media_.m3u8 | Canais grátis | Canais grátis | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR83112U5XvqQ9zjymDJmquSkiRFgR4Isf_x5zEji6aN8y3c0DpyfVpUpk&s=10
+
+SIC Alta Definição (PT) | https://production-fast-sic.content.okast.tv/fa2e8c4385712f9aa54bbe52b1bd9b6b/channels/d9070446-8448-455e-8075-773b1ba12562/fc831b20-f252-4e7d-8cc5-2d05f4d43c1c/media_.m3u8 | Canais grátis | Canais grátis | 0 | https://images.impresa.pt/opto/2024-11-02-sicaltadef.png-7adb0db7
+
+Porto Canal (PT) | https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8 | Canais grátis | Canais grátis | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSvUBbkgtOm6JUPZicJJrFYHnjBGDIU5kHLdPmqYr1hzlNhwYDQ2V0n3c&s=10
+
+Famatv (PT) | https://tv2.fastcast4u.com:3310/live/famatvlive.m3u8 | Canais grátis | Canais grátis | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShWvohVu9NiUASAAhKHYIUFdwEArUtQTCRfIqu3A5Dm4QRo0v-MZwMV-be&s=10
+
+RFPtv (PT) | https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8 | Canais grátis | Canais grátis | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv346G4A5staf_Tx4KsGXf_bDBx1guNubMBoW7G2IArwOb6rjpM_k0OUQ&s=10
+
+ConecTV Algarve (PT) | https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8 | Canais grátis | Canais grátis | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSzzb8GxVj5oeTjTGAwezsgbsrVb7UMjyndP0gNa1pdmE_uBEj4VEXaZeo&s=10
+
+Assim é Portugal (PT) | https://video04.logicahost.com.br/assimeportugal/assimeportugal/playlist.m3u8 | Canais grátis | Canais grátis | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB5kYOuaLEXuoedrZHnVyoAYun9iJckMPlaXT2r7D393QElnDZbIoYeE1A&s=10
+
+Amazon Sat | https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8 | Canais grátis | Canais grátis | 0 | https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2wyyDI0DAOkco4rjWzMtQ3pV1z53UHYVCRw4GOCWpXA&s=10
+
+COMBrasil (BR) | https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8 | Canais grátis | Canais grátis | 0 | https://play-lh.googleusercontent.com/NNaK_9ctyQ-fsvmGRcWTdjDJ-QCFNN5KNEVegk9i-2x9m12LkB_EemcDrA9STpjfBkSBsZ-5-nrrRgy5XKHdpA
+
+L!ke (BR) | https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8 | Canais grátis | Canais grátis | 0 | https://t2.tudocdn.net/332966?w=730&h=409
+
+
+
+#XXXX | XXXXXX | Canais grátis | Canais grátis | 1 | XXXXXXXX
+#XXXX | XXXXXX | Canais grátis | Canais grátis | 1 | XXXXXXXX
+#XXXX | XXXXXX | Canais grátis | Canais grátis | 1 | XXXXXXXX
+#XXXX | XXXXXX | Canais grátis | Canais grátis | 1 | XXXXXXXX
+#XXXX | XXXXXX | Canais grátis | Canais grátis | 1 | XXXXXXXX
+#XXXX | XXXXXX | Canais grátis | Canais grátis | 1 | XXXXXXXX
+#XXXX | XXXXXX | Canais grátis | Canais grátis | 1 | XXXXXXXX
+#XXXX | XXXXXX | Canais grátis | Canais grátis | 1 | XXXXXXXX
+#XXXX | XXXXXX | Canais grátis | Canais grátis | 1 | XXXXXXXX
+#XXXX | XXXXXX | Canais grátis | Canais grátis | 1 | XXXXXXXX
