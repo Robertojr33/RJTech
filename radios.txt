@@ -1287,6 +1287,12 @@ Rádio Roberto Carlos | https://stream-282.surfernetwork.com/wqvsla6ylpotv? | Ro
 # TRANSMISSÃO AO VIVO DIRETO DO ESTÚDIO   
 Rádio FM O Dia 100.5 - Alegria que Irradia | https://cdn.livespanel.com/live/fmodia/playlist.m3u8? | Transmissão ao vivo | Brasil | 1 | https://radiosbrasil.com.br/wp-content/uploads/elementor/thumbs/Radio-FM-o-Dia-qkiz652nb0sfop5owe6tmvw0whpl2in925f1tepudg.webp
 
+Super Rádio Tupi 96.5 FM Rio de Janeiro (RJ) - A rádio do Rio! | https://youtu.be/3Q6GC2bCVeY | Transmissão ao vivo | Brasil | 1 | https://play-lh.googleusercontent.com/S3Wo7sn46bp_R09GoeDSHew0B9fmpXHLWvP95jy_oRByMpN2gDsYrGtuxn3sRz4reQVqsBAZdtdJ-Io1_w8Aqg
+
+#XXXX | XXXXXX | Transmissão ao vivo | Brasil | 1 | XXXXXXXX
+
+#XXXX | XXXXXX | Transmissão ao vivo | Brasil | 1 | XXXXXXXX
+
 #XXXX | XXXXXX | Transmissão ao vivo | Brasil | 1 | XXXXXXXX
 
 
